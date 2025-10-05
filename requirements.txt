@@ -1,0 +1,6 @@
+matplotlib
+tensorflow
+tensorflow[and-cuda]
+scikit-learn
+pandas
+opencv-python
